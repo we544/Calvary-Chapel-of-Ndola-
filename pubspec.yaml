@@ -1,0 +1,32 @@
+name: calvary_chapel_ndola
+description: Calvary Chapel of Ndola - Mobile App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Audio player for sermons
+  just_audio: ^0.9.36
+  audio_session: ^0.1.18
+  # URL launcher for maps/email
+  url_launcher: ^6.2.5
+  # HTTP for contact form
+  http: ^1.2.1
+  # Shared preferences for Bible reading plan progress
+  shared_preferences: ^2.2.2
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
